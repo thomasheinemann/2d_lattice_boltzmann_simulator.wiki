@@ -6,6 +6,8 @@ Bao and Justin Meskas. Lattice boltzmann method for fluid simulations. Departmen
 New York University, 44, 2011.] It involves on grid and periodic boundary conditions. More are to come ... The grid is provided via a black and
 white png image file. 
 
+An application is provided in de. THere execute start.sh which is a shell script provided for linux.
+
 ***
 
 ![video_rho](https://user-images.githubusercontent.com/30003298/172717806-ba00f658-fcc0-4860-8624-39343402e21b.gif)
