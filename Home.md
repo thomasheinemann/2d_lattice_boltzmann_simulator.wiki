@@ -8,4 +8,6 @@ white png image file.
 
 ***
 
-### ![video_rho](https://user-images.githubusercontent.com/30003298/172717806-ba00f658-fcc0-4860-8624-39343402e21b.gif)
+![video_rho](https://user-images.githubusercontent.com/30003298/172717806-ba00f658-fcc0-4860-8624-39343402e21b.gif)
+![video_u_rho](https://user-images.githubusercontent.com/30003298/172718752-43712837-7115-48b1-a659-7e976b6777ec.gif)
+![video_u](https://user-images.githubusercontent.com/30003298/172718775-ecadc4d8-1a1b-4f2a-a53e-6c416e71ae4d.gif)
